@@ -1,0 +1,52 @@
+[0m22:03:11.388429 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d7d837eb230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d7d8155eae0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d7d817335c0>]}
+
+
+============================== 22:03:11.394824 | 504d50af-80c8-4458-99ff-045eeb5c0315 ==============================
+[0m22:03:11.394824 [info ] [MainThread]: Running with dbt=1.11.6
+[0m22:03:11.395874 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/home/ubuntu/.dbt', 'partial_parse': 'True', 'quiet': 'False', 'no_print': 'None', 'empty': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'static_parser': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'version_check': 'True', 'warn_error': 'None', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'target_path': 'None', 'cache_selected_only': 'False', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'log_format': 'default', 'invocation_command': 'dbt init test'}
+[0m22:03:11.410931 [info ] [MainThread]: Creating dbt configuration folder at /home/ubuntu/.dbt
+[0m22:03:11.413042 [debug] [MainThread]: Starter project path: /home/ubuntu/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m22:03:11.417766 [info ] [MainThread]: 
+Your new dbt project "test" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:03:11.418662 [info ] [MainThread]: Setting up your profile.
+[0m22:04:29.620425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74dc3e189c70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74dc3dafcbc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74dc40278830>]}
+
+
+============================== 22:04:29.629641 | a72a8f12-b863-4fea-9a68-bf9892c2a85c ==============================
+[0m22:04:29.629641 [info ] [MainThread]: Running with dbt=1.11.6
+[0m22:04:29.631800 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'empty': 'None', 'printer_width': '80', 'fail_fast': 'False', 'log_format': 'default', 'warn_error': 'None', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt init demo_dbt', 'version_check': 'True', 'partial_parse': 'True', 'target_path': 'None', 'quiet': 'False', 'write_json': 'True', 'no_print': 'None', 'use_experimental_parser': 'False', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'indirect_selection': 'eager', 'use_colors': 'True', 'profiles_dir': '/home/ubuntu/.dbt', 'cache_selected_only': 'False', 'log_cache_events': 'False'}
+[0m22:04:29.653860 [debug] [MainThread]: Starter project path: /home/ubuntu/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m22:04:29.663958 [info ] [MainThread]: 
+Your new dbt project "demo_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:04:29.665573 [info ] [MainThread]: Setting up your profile.
+[0m22:05:21.351413 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m22:05:21.352414 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m22:05:21.353190 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
